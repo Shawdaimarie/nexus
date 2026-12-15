@@ -1,3 +1,5 @@
 {
-  "installCommand": "npm install --omit=dev --no-audit --no-fund"
+  "installCommand": "npm install --omit=dev --no-audit --no-fund",
+  "outputDirectory": ".vercel/output",
+  "framework": "tanstack-start"
 }
